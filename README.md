@@ -7,6 +7,8 @@ compile/run/lint/format NyxilumLang (`.nx`) code via
 [NyxilumNode](https://github.com/Faneraiy14/NyxilumNode) — without manual
 `dotnet run`/copy-paste into a terminal.
 
+Part of [Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.md), my personal software brand.
+
 ## Why a separate repo instead of part of NyxilumLang
 
 This project's `node_modules` shouldn't end up in NyxilumLang's dotnet build or
@@ -25,14 +27,14 @@ Needs a built NyxilumNode nearby (`../NyxilumLang` by default,
 
 ```bash
 # Linux/Mac
-export NX_NODE_PATH=/path/to/NyxilumLang   # .exe on Windows, .dll — then runs via `dotnet`
+export NX_NODE_PATH=/path/to/Nx   # .exe on Windows, .dll — then runs via `dotnet`
 # or
 export NX_ECOSYSTEM_ROOT=/path/to/NyxilumLang
 ```
 
 ```powershell
 # Windows
-$env:NX_NODE_PATH = "C:\path\to\NyxilumLang.exe"
+$env:NX_NODE_PATH = "C:\path\to\Nx.exe"
 # or
 $env:NX_ECOSYSTEM_ROOT = "C:\path\to\NyxilumLang"
 ```

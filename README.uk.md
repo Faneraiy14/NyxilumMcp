@@ -7,6 +7,8 @@ MCP-сервер, що дозволяє AI-асистенту (Claude, Cursor т
 [NyxilumNode](https://github.com/Faneraiy14/NyxilumNode) — без ручного
 `dotnet run`/copy-paste в термінал.
 
+Частина [Nyxilum](https://github.com/Faneraiy14/portfolio/blob/main/NYXILUM.uk.md) — мого особистого бренду програм.
+
 ## Навіщо окремий репозиторій, а не частина NyxilumLang
 
 `node_modules` цього проєкту не мав би потрапляти в dotnet-збірку чи
@@ -25,14 +27,14 @@ npm install
 
 ```bash
 # Linux/Mac
-export NX_NODE_PATH=/шлях/до/NyxilumLang   # .exe на Windows, .dll — тоді запускається через `dotnet`
+export NX_NODE_PATH=/шлях/до/Nx   # .exe на Windows, .dll — тоді запускається через `dotnet`
 # або
 export NX_ECOSYSTEM_ROOT=/шлях/до/NyxilumLang
 ```
 
 ```powershell
 # Windows
-$env:NX_NODE_PATH = "C:\шлях\до\NyxilumLang.exe"
+$env:NX_NODE_PATH = "C:\шлях\до\Nx.exe"
 # або
 $env:NX_ECOSYSTEM_ROOT = "C:\шлях\до\NyxilumLang"
 ```
@@ -81,7 +83,7 @@ $env:NX_ECOSYSTEM_ROOT = "C:\шлях\до\NyxilumLang"
   інструмента) — файловий I/O обмежується тимчасовою текою запуску,
   мережа (`httpGet`/`httpServer`/`wsConnect` тощо) й читання змінних
   середовища (`osEnv`) повністю заборонені. Потребує NyxilumNode з
-  підтримкою `NX_SANDBOX` (див. [NyxilumLang README](https://github.com/Faneraiy14/NyxilumLang#пісочниця-для-ненадійного-коду));
+  підтримкою `NX_SANDBOX` (див. [NyxilumLang README](https://github.com/Faneraiy14/NyxilumLang/blob/main/README.uk.md#пісочниця-для-ненадійного-коду));
   зі старішим бінарником прапорець просто ігнорується.
 - Вивід (`stdout`/`stderr`) обрізається до 32 КБ на потік — цикл, що
   друкує мільйони рядків, не заповнить контекст відповіді.
